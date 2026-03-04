@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "673253857898",
+    "project_id": "ailoitte-1506c",
+    "storage_bucket": "ailoitte-1506c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673253857898:android:d1d71570a62005ff00c813",
+        "android_client_info": {
+          "package_name": "com.example.ailoitte_assiggnment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEbydWL4ieFRBLP62Sm1gW9M0VH8LafeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
